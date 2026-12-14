@@ -1,0 +1,2 @@
+1|Fire at main market|3|2|3|Resolved|4
+2|Fire at main market|1|1|3|Resolved|1
